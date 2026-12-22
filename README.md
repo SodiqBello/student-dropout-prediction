@@ -8,7 +8,7 @@ Students leave university for many reasons, including money problems, academic d
 
 About a third of the students in this dataset left their course. I used machine learning to test how well that can be predicted at enrolment, after one semester and after two.
 
-It began as coursework for my MSc Data Science. I later checked it, [corrected it](docs/what_i_fixed.md) and added the question of timing.
+This was one of my assigned tasks for my MSc Data Science. I later checked it, [corrected it](docs/what_i_fixed.md) and added the question of timing.
 
 ## What I found
 
