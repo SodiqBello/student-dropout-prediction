@@ -1,5 +1,11 @@
 # Which students are at risk of dropping out, and how early can we tell?
 
+**Aim:** To find which methods give reliable, interpretable predictions of student dropout, and how those predictions could support early-warning systems in universities.
+
+## Introduction
+
+Students leave university for many reasons, including money problems, academic difficulty and the quality of support they receive [1]. Knowing early who is at risk gives a university time to offer help. Accurate prediction is not enough on its own, though. In a Dutch field experiment, an early-warning system identified students at risk, but the counselling based on it did not reduce dropout [2].
+
 About a third of the students in this dataset left their course. I used machine learning to test how well that can be predicted at enrolment, after one semester and after two.
 
 It began as coursework for my MSc Data Science. I later checked it, [corrected it](docs/what_i_fixed.md) and added the question of timing.
@@ -22,7 +28,7 @@ It began as coursework for my MSc Data Science. I later checked it, [corrected i
 
 ## What a university could take from this
 
-- **Use first-semester results as the trigger for support.** That is early enough to help and accurate enough to be useful.
+- **Use first-semester results as the trigger for support.** By then the predictions are accurate enough to be useful, and there is still time to offer help.
 - **Don't single out individuals at enrolment.** Offer support to everyone at that stage, because the model is often wrong and its mistakes fall unevenly.
 - **Check for bias before using it.** The gap between men and women narrows after semester 1 (62% and 47% reached) but does not close.
 
@@ -63,6 +69,11 @@ pip install -r requirements.txt
 ```
 
 Then run the notebooks from the `notebooks` folder.
+
+## References
+
+1. Apumayta, R. Q., Cayllahua, J. C., Pari, A. C., Choque, V. I., Valverde, J. C. C. and Ataypoma, D. H. (2024). University dropout: A systematic review of the main determinant factors (2020-2024). *F1000Research*, 13, 942. https://doi.org/10.12688/f1000research.154263.2
+2. Plak, S., Cornelisz, I., Meeter, M. and van Klaveren, C. (2022). Early warning systems for more effective student counselling in higher education: Evidence from a Dutch field experiment. *Higher Education Quarterly*, 76(1), 131-152. https://doi.org/10.1111/hequ.12298
 
 ## Data source
 
