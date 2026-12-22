@@ -1,0 +1,6 @@
+model,version,accuracy,macro_f1,dropouts_found,enrolled_found
+"Always ""Graduate""",-,0.499,0.222,0.0,0.0
+Logistic regression,Original,0.733,0.694,0.681,0.634
+Logistic regression,Corrected,0.746,0.71,0.721,0.647
+Random forest,Original,0.777,0.698,0.768,0.357
+Random forest,Corrected,0.77,0.67,0.768,0.269
