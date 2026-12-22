@@ -1,0 +1,7 @@
+moment,fees_and_debt,contacted_who_drop_out,dropouts_reached,auc,auc_low,auc_high
+At enrolment,left out,0.65,0.405,0.768,0.754,0.783
+After semester 1,left out,0.873,0.544,0.882,0.87,0.893
+After semester 2,left out,0.918,0.571,0.907,0.896,0.917
+At enrolment,included,0.777,0.484,0.821,0.808,0.835
+After semester 1,included,0.915,0.57,0.905,0.894,0.915
+After semester 2,included,0.933,0.581,0.921,0.911,0.931

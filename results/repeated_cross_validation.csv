@@ -1,0 +1,5 @@
+model,metric,original,corrected,change,splits_improved
+Logistic regression,accuracy,0.741,0.749,0.008,11 of 15
+Logistic regression,f1_macro,0.7,0.709,0.009,11 of 15
+Random forest,accuracy,0.773,0.772,-0.001,6 of 15
+Random forest,f1_macro,0.689,0.684,-0.005,4 of 15

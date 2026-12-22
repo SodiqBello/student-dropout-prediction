@@ -1,0 +1,9 @@
+# Random forests changed how they use class weights in scikit-learn 1.9,
+# so newer versions give different results. See docs/what_i_fixed.md.
+scikit-learn==1.6.1
+scipy==1.15.3
+numpy
+pandas
+matplotlib
+seaborn
+jupyter
